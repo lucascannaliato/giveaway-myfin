@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Giveaway 100 € MyFin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: amichevole e chiaro, come un messaggio fissato del gruppo bonus.
+   IDEA: un biglietto della lotteria: in alto il premio, sotto i passaggi per ottenere il biglietto.
+   PICTURE: il biglietto dorato con premio, scadenza ed estrazione, e il codice da copiare.
+   COLOUR and TYPE: notte #0a0c11, oro #f2c14e per premio e codice, verde per i passaggi fatti; Sora + Plus Jakarta Sans.
+   LAYOUT: una colonna da telefono, max 720px: biglietto, passaggi numerati, punti, estrazione, regole. */
+:root{color-scheme:dark;--bg:#0a0c11;--s:#11141c;--s2:#161a24;--s3:#1d2230;--line:#262c3a;--l2:#323a4c;--ink:#e8eaf0;--mut:#9aa2b5;--gold:#f2c14e;--gink:#2a2006;--ok:#3ddc97;--okb:#0f2e22;--bad:#ff8080;--badb:#3a1418}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+.wrap{max-width:720px;margin:0 auto;padding:clamp(20px,5vw,44px) 18px 56px}
+h1,h2,.big{font-family:"Sora",system-ui,sans-serif;letter-spacing:-.02em}
+h2{font-size:21px;line-height:1.2;margin:40px 0 14px}
+p{margin:0 0 10px}a{color:var(--gold)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body><div class="wrap">
+
+<style>
+.tk{position:relative;border-radius:18px;background:linear-gradient(135deg,#2e2510 0%,#1a2a22 100%);border:1px solid #5a4818;padding:24px 22px 20px;overflow:hidden}
+.tk::before,.tk::after{content:"";position:absolute;top:62%;width:26px;height:26px;border-radius:50%;background:var(--bg);border:1px solid #5a4818}
+.tk::before{left:-14px}.tk::after{right:-14px}
+.tk .k{font-size:13px;font-weight:700;color:var(--gold)}
+.tk h1{font-size:clamp(34px,9vw,52px);line-height:1.05;margin:6px 0 8px;text-wrap:balance}
+.tk .sub{color:var(--mut);max-width:52ch}
+.tk .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px;padding-top:18px;border-top:2px dashed rgba(242,193,78,.35)}
+.tk .row div{font-size:13px;color:var(--mut)}.tk .row b{display:block;font:700 17px "Sora",sans-serif;color:var(--ink);white-space:nowrap}
+.bonus{margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--okb);color:var(--ok);font-weight:600;font-size:15px}
+@media(max-width:420px){.tk .row{grid-template-columns:1fr 1fr}.tk .row div:last-child{grid-column:1/-1}}
+</style>
+<section class="tk">
+  <div class="k">Giveaway del gruppo bonus</div>
+  <h1>Vinci 100 € con MyFin</h1>
+  <p class="sub">Iscriviti a MyFin con il mio codice, completa i passaggi e ricevi il tuo biglietto per l'estrazione. Porta un amico e i biglietti diventano due.</p>
+  <div class="row"><div>Premio<b>100 €</b></div><div>Iscrizioni fino al<b>28/12</b></div><div>Estrazione in diretta<b>2/1/2027</b></div></div>
+</section>
+<div class="bonus">In più MyFin ti regala 10 € quando completi i passaggi, anche se non vinci.</div>
+
+<style>
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:10px;counter-reset:s}
+.steps>li{counter-increment:s;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;background:var(--s);border:1px solid var(--line);border-radius:14px;padding:16px}
+.steps>li::before{content:counter(s);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--s3);color:var(--gold);font:700 17px "Sora",sans-serif}
+.steps b{display:block;font-size:16.5px;margin-bottom:2px}
+.steps p{color:var(--mut);margin:0}
+.code{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.code output{font:700 24px "Sora",monospace;letter-spacing:.06em;color:var(--gold);background:var(--s2);border:1px dashed #5a4818;border-radius:10px;padding:8px 14px;user-select:all}
+.btn{all:unset;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:10px;font-weight:700;font-size:15px;background:var(--gold);color:var(--gink);text-decoration:none;box-sizing:border-box}
+.btn.ghost{background:var(--s3);color:var(--ink);border:1px solid var(--l2)}
+.btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.no{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--badb);color:var(--bad);font-size:14px}
+.list{margin:8px 0 0;padding-left:18px;color:var(--mut)}
+</style>
+<h2>Come partecipare</h2>
+<ol class="steps">
+  <li><div><b>Scarica l'app MyFin</b><p>Cercala su App Store (iPhone) o Google Play (Android) scrivendo "MyFin" e installala.</p></div></li>
+  <li><div><b>Registrati con il mio codice</b><p>Durante la registrazione inserisci questo codice. Senza codice non ricevi il bonus e non partecipi.</p>
+    <div class="code"><output id="cd">LU00ML43</output><button class="btn ghost" id="cp" type="button">Copia codice</button></div></div></li>
+  <li><div><b>Verifica il profilo</b><p>Segui la verifica nell'app con il tuo documento d'identità. Il profilo deve essere a tuo nome.</p></div></li>
+  <li><div><b>Spendi 11 € con la carta MyFin</b><p>Ricarica il conto e fai un pagamento di 11 € con la carta MyFin (non li spenderai realmente).</p></div></li>
+  <li><div><b>Ricevi i 10 €</b><p>Solitamente arrivano entro 5 ore dal tuo ultimo passaggio. Fai uno screenshot dell'accredito.</p></div></li>
+  <li><div><b>Scrivimi in privato su WhatsApp</b><p>Mandami questi dati, tutti in un messaggio:</p>
+    <ul class="list"><li>nome e cognome usati su MyFin</li><li>chi ti ha invitato al giveaway (se qualcuno del gruppo)</li><li>lo screenshot dei 10 € ricevuti</li></ul>
+    <p style="margin-top:8px">Quando ho verificato tutto, ti confermo il numero del tuo biglietto.</p></div></li>
+</ol>
+
+<style>
+.pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pt{background:var(--s);border:1px solid var(--line);border-radius:14px;padding:16px}
+.pt .big{font-size:34px;font-weight:700;color:var(--gold);line-height:1.1}
+.pt p{color:var(--mut);margin:6px 0 0;font-size:15px}
+.ex{margin-top:10px;background:var(--s2);border-radius:12px;padding:14px 16px;font-size:15px;color:var(--mut)}.ex b{color:var(--ink)}
+@media(max-width:480px){.pts{grid-template-columns:1fr}}
+</style>
+<h2>Punti e biglietti</h2>
+<div class="pts">
+  <div class="pt"><div class="big">1 punto</div><p>Completi tutti i passaggi qui sopra e mi mandi la prova.</p></div>
+  <div class="pt"><div class="big">+1 punto</div><p>Porti un amico che completa anche lui tutti i passaggi. Massimo un punto extra a testa, quindi al massimo 2 punti.</p></div>
+</div>
+<div class="ex"><b>Ogni punto è un biglietto.</b> Con 2 punti hai il doppio delle possibilità.<br><br><b>Come far contare il tuo amico:</b> anche il tuo amico si iscrive con il mio codice <b>LU00ML43</b> (non con il tuo) e, quando mi scrive, indica il tuo nome come persona che l'ha invitato. Il punto extra arriva solo quando il tuo amico è verificato.</div>
+
+<style>
+.tl{display:grid;gap:0;border-left:2px solid var(--l2);margin-left:8px;padding-left:22px}
+.tl div{position:relative;padding:0 0 18px}
+.tl div::before{content:"";position:absolute;left:-30px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px var(--bg)}
+.tl time{display:block;font:700 15px "Sora",sans-serif;color:var(--gold)}
+.tl p{color:var(--mut);margin:2px 0 0}
+</style>
+<h2>Date ed estrazione</h2>
+<div class="tl">
+  <div><time>Da oggi al 28 dicembre</time><p>Iscrizioni aperte. Mandami la prova appena ricevi i 10 €. La promo MyFin finisce il 31/12, quindi non aspettare l'ultimo giorno.</p></div>
+  <div><time>Fine dicembre</time><p>Pubblico nel gruppo l'elenco finale con i biglietti di ognuno. Se manca qualcuno, è il momento di dirmelo.</p></div>
+  <div><time>2 gennaio 2027</time><p>Estrazione in diretta, casuale: un numero da 1 al totale dei biglietti. Chi ha quel biglietto vince.</p></div>
+</div>
+
+<style>
+.rules{background:var(--s);border:1px solid var(--line);border-radius:14px;padding:6px 18px}
+.rules div{padding:12px 0;border-bottom:1px solid var(--line);color:var(--mut);font-size:15px}.rules div:last-child{border-bottom:0}
+.rules b{color:var(--ink)}
+.foot{margin-top:28px;font-size:13px;color:var(--mut)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--s3);border:1px solid var(--l2);padding:10px 16px;border-radius:10px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s}#toast.on{opacity:1}
+</style>
+<h2>Regole</h2>
+<div class="rules">
+  <div><b>Una partecipazione a persona.</b> Il profilo MyFin deve essere tuo e verificato con il tuo documento. Doppi account o profili di altri vengono esclusi.</div>
+  <div><b>Valgono solo le iscrizioni con il codice LU00ML43</b> completate entro il 28/12 e con la prova mandata su WhatsApp.</div>
+  <div><b>Chi indica sé stesso come invitante</b>, o amici che non completano i passaggi, non danno punti extra.</div>
+  <div><b>Il premio è di 100 €</b>, pagato al vincitore con bonifico.</div>
+  <div><b>Il vincitore viene contattato in privato</b> e ha 7 giorni per rispondere. Se non risponde, si estrae un nuovo numero in diretta.</div>
+  <div><b>I tuoi dati</b> (nome e screenshot) servono solo per verificare la partecipazione e li cancello dopo il giveaway.</div>
+</div>
+<p class="foot">Giveaway personale del gruppo bonus, non organizzato né sponsorizzato da MyFin. Le condizioni del bonus da 10 € sono quelle della promo "Invita un amico" di MyFin, valida fino al 31/12/2026.</p>
+<div id="toast" role="status"></div>
+</div>
+<script>
+{
+const t=document.getElementById('toast');
+document.getElementById('cp').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('LU00ML43');t.textContent='Codice copiato'}
+  catch(e){const r=document.createRange();r.selectNodeContents(document.getElementById('cd'));const s=getSelection();s.removeAllRanges();s.addRange(r);t.textContent='Codice selezionato: copialo'}
+  t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2000);
+});
+}
+</script>
+</body></html>
